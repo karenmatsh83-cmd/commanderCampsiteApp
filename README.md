@@ -14,13 +14,13 @@ Commander Campsite App is an Android application designed to help campsite comma
 ## Screenshots
 
 ### Splash Screen
-![Splash Screen](SplashScreen.png)
+![Splash Screen](Splash Screen.png)
 
 ### Main Screen
-![Main Screen](MainScreen.png)
+![Main Screen](Main Screen.png)
 
 ### Detail Screen
-![Detail Screen](DetailScreen.png)
+![Detail Screen](Detail Screen.png)
 
 ### Main Screen
 * Displays the total number of packed items
